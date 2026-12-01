@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "bluefile_b3": "b3:4c753637f5fad13a7b63a1a543d5b4a8e4307a5689ee51d01985805a77153e9f",
+  "manifest": {
+    "schema": 1,
+    "name": "bidama-kaaneru",
+    "version": "0.1.0",
+    "needs": {},
+    "when": "anytime",
+    "sources": {},
+    "packages": [
+      "bidamas"
+    ],
+    "runs": {},
+    "tools": [
+      "llvmPackages.llvm"
+    ],
+    "checks": {
+      "heni-mutations": {
+        "file": "gen/heni-gate.b",
+        "inputs": [
+          "bidamas",
+          "heni"
+        ]
+      }
+    },
+    "apps": {},
+    "catalog": "bidamas/CATALOG.md",
+    "coverage": "gen/test-beside.b"
+  },
+  "sources": {}
+}
